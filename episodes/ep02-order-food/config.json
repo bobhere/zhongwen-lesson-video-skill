@@ -1,0 +1,514 @@
+{
+ "ep_label": "ORDER FOOD IN CHINESE  |  EP 02",
+ "title_badge": "EP 02",
+ "title_gold": "ORDER FOOD",
+ "hook_sub": "IN CHINESE   |   NO MORE POINTING   |   3 MINUTES",
+ "hook_chips": [
+  "Say what you want",
+  "Count with lines",
+  "Control the spice"
+ ],
+ "sections": [
+  "WANT",
+  "COUNT",
+  "SPICY",
+  "ORDER",
+  "QUIZ",
+  "SAY IT",
+  "APP"
+ ],
+ "wall_words": [
+  "饺子",
+  "面条",
+  "米饭",
+  "茶",
+  "水",
+  "辣",
+  "不辣",
+  "好吃",
+  "我要",
+  "谢谢",
+  "请",
+  "买单",
+  "多少钱",
+  "菜单",
+  "筷子",
+  "汤",
+  "鸡蛋",
+  "牛肉",
+  "鸡肉",
+  "豆腐",
+  "啤酒",
+  "咖啡",
+  "你好",
+  "一",
+  "二",
+  "三",
+  "两个",
+  "不要辣",
+  "再见",
+  "服务员",
+  "欢迎",
+  "太好了",
+  "包子",
+  "炒饭",
+  "热",
+  "冷",
+  "甜",
+  "咸",
+  "好",
+  "吃"
+ ],
+ "app": {
+  "name": "Learn Chinese & Mandarin",
+  "store_name": "Learn Chinese & Mandarin",
+  "subtitle": "Speak, Read, Words & Grammar",
+  "icon": "/Users/Zhuanz/中文学习 app/产品介绍素材/Zhongwen-icon-1024.png",
+  "logo": "",
+  "home_shot": "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/01-home-study-tools.png",
+  "features": [
+   [
+    "Word books",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/04-word-detail.png"
+   ],
+   [
+    "Grammar",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/05-grammar-point.png"
+   ],
+   [
+    "Real-life dialogues",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/06-dialogue-first-meeting.png"
+   ],
+   [
+    "Graded reading",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/07-graded-reading.png"
+   ]
+  ],
+  "tagline": "From your first word to HSK"
+ },
+ "outro": {
+  "title": "YOUR TURN!",
+  "emoji": "🍵",
+  "question": "How do you say: I want tea?",
+  "typed": "wǒ yào chá",
+  "sheet_title": "BEGINNER WORD BOOK",
+  "sheet_sub": "inside the app",
+  "rows": [
+   [
+    "你好",
+    "nǐ hǎo",
+    "hello"
+   ],
+   [
+    "谢谢",
+    "xièxie",
+    "thank you"
+   ],
+   [
+    "我要",
+    "wǒ yào",
+    "I want"
+   ],
+   [
+    "好吃",
+    "hǎo chī",
+    "tasty"
+   ],
+   [
+    "买单",
+    "mǎidān",
+    "the check"
+   ],
+   [
+    "再见",
+    "zàijiàn",
+    "goodbye"
+   ]
+  ],
+  "follow": "FOLLOW for Lesson 3"
+ },
+ "music": "~/Downloads/soutuya-1a24a87caf7-14feb49ad.MP4",
+ "workdir": "/Users/Zhuanz/中文学习 app/content-runs/tiktok-lessons/work/ep02-order-food",
+ "output": "~/Downloads/order-food-in-chinese-EP02-v5.mp4",
+ "voice_en": "en-US-AndrewNeural",
+ "voice_zh": "zh-CN-XiaoxiaoNeural",
+ "clips": {
+  "h1": [
+   "en",
+   "Can you order dinner in Chinese?"
+  ],
+  "h2": [
+   "en",
+   "In three minutes, you will. No pointing. No panic. Just delicious food."
+  ],
+  "h3": [
+   "en",
+   "Grab a pen. Ready?"
+  ],
+  "s1a": [
+   "en",
+   "Step one. Say what you want."
+  ],
+  "s1b1": [
+   "en",
+   "In Chinese, you only need one magic pattern."
+  ],
+  "s1b2": [
+   "zh",
+   "我要"
+  ],
+  "s1b3": [
+   "en",
+   "It means: I want."
+  ],
+  "s1c1": [
+   "en",
+   "Add your food. Dumplings."
+  ],
+  "s1c2": [
+   "zh",
+   "我要饺子"
+  ],
+  "s1c3": [
+   "en",
+   "Noodles."
+  ],
+  "s1c4": [
+   "zh",
+   "我要面条"
+  ],
+  "s1c5": [
+   "en",
+   "Tea."
+  ],
+  "s1c6": [
+   "zh",
+   "我要茶"
+  ],
+  "s1c7": [
+   "en",
+   "See? I want, plus the food. That's it."
+  ],
+  "s2a": [
+   "en",
+   "Step two. Count with lines."
+  ],
+  "s2b1": [
+   "en",
+   "One is one line."
+  ],
+  "s2b2": [
+   "zh",
+   "一"
+  ],
+  "s2b3": [
+   "en",
+   "Two is two lines."
+  ],
+  "s2b4": [
+   "zh",
+   "二"
+  ],
+  "s2b5": [
+   "en",
+   "Three is three lines."
+  ],
+  "s2b6": [
+   "zh",
+   "三"
+  ],
+  "s2c1": [
+   "en",
+   "But when you order two of something, Chinese uses a different word."
+  ],
+  "s2c2": [
+   "zh",
+   "两"
+  ],
+  "s2d1": [
+   "en",
+   "Let's build an order, block by block."
+  ],
+  "s2d2": [
+   "zh",
+   "我要"
+  ],
+  "s2d3": [
+   "zh",
+   "两"
+  ],
+  "s2d4": [
+   "zh",
+   "个"
+  ],
+  "s2d5": [
+   "zh",
+   "饺子"
+  ],
+  "s2d6": [
+   "en",
+   "Now all together."
+  ],
+  "s2d7": [
+   "zh",
+   "我要两个饺子"
+  ],
+  "s2d8": [
+   "en",
+   "I want two dumplings!"
+  ],
+  "s3a": [
+   "en",
+   "Step three. Control the spice."
+  ],
+  "s3b1": [
+   "en",
+   "Many Chinese dishes are hot."
+  ],
+  "s3b2": [
+   "zh",
+   "辣"
+  ],
+  "s3b3": [
+   "en",
+   "Spicy."
+  ],
+  "s3c1": [
+   "en",
+   "Don't want the heat? Swap one word."
+  ],
+  "s3c2": [
+   "zh",
+   "不要"
+  ],
+  "s3c3": [
+   "en",
+   "Don't want."
+  ],
+  "s3c4": [
+   "zh",
+   "不要辣"
+  ],
+  "s3c5": [
+   "en",
+   "No spicy, please."
+  ],
+  "s4a": [
+   "en",
+   "Step four. Your first full order."
+  ],
+  "s4b1": [
+   "en",
+   "The waiter asks:"
+  ],
+  "s4b2": [
+   "zh",
+   "你要什么？"
+  ],
+  "s4b3": [
+   "en",
+   "What do you want?"
+  ],
+  "s4b4": [
+   "en",
+   "You say:"
+  ],
+  "s4b5": [
+   "zh",
+   "我要两个饺子，不要辣，谢谢。"
+  ],
+  "s4b6": [
+   "en",
+   "Two dumplings, no spicy, thank you."
+  ],
+  "s4c1": [
+   "en",
+   "Delicious? Tell the chef."
+  ],
+  "s4c2": [
+   "zh",
+   "好吃！"
+  ],
+  "s4c3": [
+   "en",
+   "Tasty!"
+  ],
+  "s4c4": [
+   "en",
+   "Time to pay? Say:"
+  ],
+  "s4c5": [
+   "zh",
+   "买单！"
+  ],
+  "s4c6": [
+   "en",
+   "Check, please."
+  ],
+  "q0": [
+   "en",
+   "Pop quiz! Three seconds each."
+  ],
+  "q1a": [
+   "en",
+   "How do you say: I want noodles?"
+  ],
+  "q1b": [
+   "zh",
+   "我要面条"
+  ],
+  "q1c": [
+   "en",
+   "Yes! The other one says: I love noodles."
+  ],
+  "q2a": [
+   "en",
+   "Which one means: no spicy?"
+  ],
+  "q2b": [
+   "zh",
+   "不要辣"
+  ],
+  "q2c": [
+   "en",
+   "Right! The other one means: so spicy."
+  ],
+  "q3a": [
+   "en",
+   "How do you ask for the check?"
+  ],
+  "q3b": [
+   "zh",
+   "买单"
+  ],
+  "q3c": [
+   "en",
+   "Correct! The other one is goodbye. Don't leave without paying!"
+  ],
+  "w0": [
+   "en",
+   "Five phrases to say out loud. Repeat after me."
+  ],
+  "w1a": [
+   "en",
+   "I want."
+  ],
+  "w1b": [
+   "zh",
+   "我要"
+  ],
+  "w1c": [
+   "zh",
+   "我要",
+   "-40%"
+  ],
+  "w2a": [
+   "en",
+   "Two pieces."
+  ],
+  "w2b": [
+   "zh",
+   "两个"
+  ],
+  "w2c": [
+   "zh",
+   "两个",
+   "-40%"
+  ],
+  "w3a": [
+   "en",
+   "No spicy."
+  ],
+  "w3b": [
+   "zh",
+   "不要辣"
+  ],
+  "w3c": [
+   "zh",
+   "不要辣",
+   "-40%"
+  ],
+  "w4a": [
+   "en",
+   "Tasty!"
+  ],
+  "w4b": [
+   "zh",
+   "好吃"
+  ],
+  "w4c": [
+   "zh",
+   "好吃",
+   "-40%"
+  ],
+  "w5a": [
+   "en",
+   "Check, please."
+  ],
+  "w5b": [
+   "zh",
+   "买单"
+  ],
+  "w5c": [
+   "zh",
+   "买单",
+   "-40%"
+  ],
+  "o1": [
+   "en",
+   "Your turn!"
+  ],
+  "o2": [
+   "en",
+   "How do you say: I want tea? Comment your answer in pinyin."
+  ],
+  "o3": [
+   "en",
+   "Want more words like these? They're in the app's beginner word books."
+  ],
+  "o4": [
+   "en",
+   "Follow for lesson three. See you next time!"
+  ],
+  "o5": [
+   "zh",
+   "再见！"
+  ],
+  "a1": [
+   "en",
+   "Want more lessons like this? Try our app: Learn Chinese and Mandarin."
+  ],
+  "a2a": [
+   "en",
+   "Word books."
+  ],
+  "a2b": [
+   "en",
+   "Grammar."
+  ],
+  "a2c": [
+   "en",
+   "Real-life dialogues."
+  ],
+  "a2d": [
+   "en",
+   "And graded reading."
+  ],
+  "a2e": [
+   "en",
+   "From your very first word, all the way to H S K."
+  ],
+  "a3a": [
+   "en",
+   "Open the App Store and search:"
+  ],
+  "a3b": [
+   "en",
+   "Learn Chinese and Mandarin."
+  ],
+  "a3c": [
+   "en",
+   "Look for the dark icon with the red bookmark."
+  ]
+ }
+}

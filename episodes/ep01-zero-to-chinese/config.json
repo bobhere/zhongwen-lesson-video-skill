@@ -1,0 +1,482 @@
+{
+ "ep_label": "ZERO TO CHINESE  |  EP 01",
+ "title_badge": "ZERO",
+ "title_gold": "TO CHINESE",
+ "hook_sub": "COMPLETE BEGINNER   |   YOUR FIRST WORDS   |   3 MINUTES",
+ "hook_chips": [
+  "No grammar headaches",
+  "Characters are pictures",
+  "4 magic tones"
+ ],
+ "sections": [
+  "VERBS",
+  "PICTURES",
+  "TONES",
+  "QUIZ",
+  "WORDS",
+  "RECAP",
+  "APP"
+ ],
+ "wall_words": [
+  "你好",
+  "谢谢",
+  "再见",
+  "对不起",
+  "我爱你",
+  "好吃",
+  "干杯",
+  "多少钱",
+  "水",
+  "火",
+  "山",
+  "人",
+  "明",
+  "好",
+  "马",
+  "妈",
+  "吃",
+  "喝",
+  "茶",
+  "猫",
+  "狗",
+  "朋友",
+  "老师",
+  "学生",
+  "中国",
+  "北京",
+  "没关系",
+  "请",
+  "是",
+  "不",
+  "我们",
+  "你们",
+  "爱",
+  "家",
+  "大",
+  "小",
+  "新年快乐",
+  "加油",
+  "好的",
+  "太好了"
+ ],
+ "app": {
+  "name": "Learn Chinese & Mandarin",
+  "store_name": "Learn Chinese & Mandarin",
+  "subtitle": "Speak, Read, Words & Grammar",
+  "icon": "/Users/Zhuanz/中文学习 app/产品介绍素材/Zhongwen-icon-1024.png",
+  "logo": "",
+  "home_shot": "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/01-home-study-tools.png",
+  "features": [
+   [
+    "Word books",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/04-word-detail.png"
+   ],
+   [
+    "Grammar",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/05-grammar-point.png"
+   ],
+   [
+    "Real-life dialogues",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/06-dialogue-first-meeting.png"
+   ],
+   [
+    "Graded reading",
+    "/Users/Zhuanz/中文学习 app/design-v4/store-screenshots/2026-11-27/raw/07-graded-reading.png"
+   ]
+  ],
+  "tagline": "From your first word to HSK"
+ },
+ "outro": {
+  "title": "YOUR TURN!",
+  "emoji": "🙏",
+  "question": "How do you say: thank you?",
+  "typed": "xièxie",
+  "sheet_title": "BEGINNER WORD BOOK",
+  "sheet_sub": "inside the app",
+  "rows": [
+   [
+    "你好",
+    "nǐ hǎo",
+    "hello"
+   ],
+   [
+    "谢谢",
+    "xièxie",
+    "thank you"
+   ],
+   [
+    "对不起",
+    "duìbuqǐ",
+    "sorry"
+   ],
+   [
+    "再见",
+    "zàijiàn",
+    "goodbye"
+   ],
+   [
+    "我爱你",
+    "wǒ ài nǐ",
+    "I love you"
+   ],
+   [
+    "好吃",
+    "hǎo chī",
+    "tasty"
+   ]
+  ],
+  "follow": "FOLLOW for Lesson 2"
+ },
+ "music": "~/Downloads/soutuya-1a24a87caf7-14feb49ad.MP4",
+ "workdir": "/Users/Zhuanz/中文学习 app/content-runs/tiktok-lessons/work/ep01-zero-to-chinese",
+ "output": "~/Downloads/zero-to-chinese-EP01-v2.mp4",
+ "voice_en": "en-US-AndrewNeural",
+ "voice_zh": "zh-CN-XiaoxiaoNeural",
+ "clips": {
+  "h1": [
+   "en",
+   "Think Chinese is impossible?"
+  ],
+  "h2": [
+   "en",
+   "Here are three secrets that make it way easier than you think."
+  ],
+  "h3": [
+   "en",
+   "Grab a pen. Ready?"
+  ],
+  "s1a": [
+   "en",
+   "Secret number one. Chinese verbs never change."
+  ],
+  "s1b1": [
+   "en",
+   "In English, you say: I eat."
+  ],
+  "s1b2": [
+   "en",
+   "He eats."
+  ],
+  "s1b3": [
+   "en",
+   "She ate."
+  ],
+  "s1b4": [
+   "en",
+   "We have eaten."
+  ],
+  "s1c1": [
+   "en",
+   "In Chinese?"
+  ],
+  "s1c2": [
+   "zh",
+   "吃"
+  ],
+  "s1c3": [
+   "en",
+   "Just one word. It means: to eat."
+  ],
+  "s1d1": [
+   "zh",
+   "我吃"
+  ],
+  "s1d2": [
+   "zh",
+   "他吃"
+  ],
+  "s1d3": [
+   "zh",
+   "我们吃"
+  ],
+  "s1d4": [
+   "en",
+   "Same word, every time. No endings. No headaches."
+  ],
+  "s2a": [
+   "en",
+   "Secret number two. Chinese characters are tiny pictures."
+  ],
+  "s2b1": [
+   "en",
+   "A person."
+  ],
+  "s2b2": [
+   "zh",
+   "人"
+  ],
+  "s2b3": [
+   "en",
+   "A mountain."
+  ],
+  "s2b4": [
+   "zh",
+   "山"
+  ],
+  "s2b5": [
+   "en",
+   "Fire."
+  ],
+  "s2b6": [
+   "zh",
+   "火"
+  ],
+  "s2c": [
+   "en",
+   "And they snap together like Lego."
+  ],
+  "s2d1": [
+   "en",
+   "Sun plus moon makes"
+  ],
+  "s2d2": [
+   "zh",
+   "明"
+  ],
+  "s2d3": [
+   "en",
+   "bright."
+  ],
+  "s2d4": [
+   "en",
+   "Woman plus child makes"
+  ],
+  "s2d5": [
+   "zh",
+   "好"
+  ],
+  "s2d6": [
+   "en",
+   "good."
+  ],
+  "s2d7": [
+   "en",
+   "Tree plus tree makes"
+  ],
+  "s2d8": [
+   "zh",
+   "林"
+  ],
+  "s2d9": [
+   "en",
+   "woods."
+  ],
+  "s3a": [
+   "en",
+   "Secret number three. The four tones. This is the only tricky part."
+  ],
+  "s3b": [
+   "en",
+   "Same sound, four pitches, four meanings. Listen."
+  ],
+  "s3c1": [
+   "zh",
+   "妈",
+   "-25%"
+  ],
+  "s3c2": [
+   "en",
+   "mom."
+  ],
+  "s3c3": [
+   "zh",
+   "麻",
+   "-25%"
+  ],
+  "s3c4": [
+   "en",
+   "hemp."
+  ],
+  "s3c5": [
+   "zh",
+   "马",
+   "-25%"
+  ],
+  "s3c6": [
+   "en",
+   "horse."
+  ],
+  "s3c7": [
+   "zh",
+   "骂",
+   "-25%"
+  ],
+  "s3c8": [
+   "en",
+   "to scold."
+  ],
+  "s3d": [
+   "en",
+   "Careful! Mix up mom and horse, and dinner gets awkward."
+  ],
+  "q0": [
+   "en",
+   "Pop quiz! Three seconds each. Shout your answer."
+  ],
+  "q1a": [
+   "en",
+   "Which one means horse?"
+  ],
+  "q1b": [
+   "zh",
+   "马"
+  ],
+  "q1c": [
+   "en",
+   "Dipping tone. Horse!"
+  ],
+  "q2a": [
+   "en",
+   "Woman plus child makes which character?"
+  ],
+  "q2b": [
+   "zh",
+   "好"
+  ],
+  "q2c": [
+   "en",
+   "Good!"
+  ],
+  "q3a": [
+   "en",
+   "How do you say: we eat?"
+  ],
+  "q3b": [
+   "zh",
+   "我们吃"
+  ],
+  "q3c": [
+   "en",
+   "We eat. Nailed it!"
+  ],
+  "w0": [
+   "en",
+   "Now five words you can use today. Say them with me."
+  ],
+  "w1a": [
+   "en",
+   "Hello."
+  ],
+  "w1b": [
+   "zh",
+   "你好"
+  ],
+  "w1c": [
+   "zh",
+   "你好",
+   "-40%"
+  ],
+  "w2a": [
+   "en",
+   "Thank you."
+  ],
+  "w2b": [
+   "zh",
+   "谢谢"
+  ],
+  "w2c": [
+   "zh",
+   "谢谢",
+   "-40%"
+  ],
+  "w3a": [
+   "en",
+   "Sorry."
+  ],
+  "w3b": [
+   "zh",
+   "对不起"
+  ],
+  "w3c": [
+   "zh",
+   "对不起",
+   "-40%"
+  ],
+  "w4a": [
+   "en",
+   "Goodbye."
+  ],
+  "w4b": [
+   "zh",
+   "再见"
+  ],
+  "w4c": [
+   "zh",
+   "再见",
+   "-40%"
+  ],
+  "w5a": [
+   "en",
+   "And the best one. I love you."
+  ],
+  "w5b": [
+   "zh",
+   "我爱你"
+  ],
+  "w5c": [
+   "zh",
+   "我爱你",
+   "-40%"
+  ],
+  "r1": [
+   "en",
+   "Here's your cheat sheet. Screenshot it!"
+  ],
+  "a1": [
+   "en",
+   "Want more lessons like this? Try our app: Learn Chinese and Mandarin."
+  ],
+  "a2a": [
+   "en",
+   "Word books."
+  ],
+  "a2b": [
+   "en",
+   "Grammar."
+  ],
+  "a2c": [
+   "en",
+   "Real-life dialogues."
+  ],
+  "a2d": [
+   "en",
+   "And graded reading."
+  ],
+  "a2e": [
+   "en",
+   "From your very first word, all the way to H S K."
+  ],
+  "a3a": [
+   "en",
+   "Open the App Store and search:"
+  ],
+  "a3b": [
+   "en",
+   "Learn Chinese and Mandarin."
+  ],
+  "a3c": [
+   "en",
+   "Look for the dark icon with the red bookmark."
+  ],
+  "o1": [
+   "en",
+   "Your turn!"
+  ],
+  "o2": [
+   "en",
+   "How do you say: thank you? Comment your answer in pinyin."
+  ],
+  "o3": [
+   "en",
+   "Want more words like these? They're in the app's beginner word books."
+  ],
+  "o4": [
+   "en",
+   "Follow for lesson two: ordering food in Chinese!"
+  ],
+  "o5": [
+   "zh",
+   "再见！"
+  ]
+ }
+}
