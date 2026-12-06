@@ -15,7 +15,7 @@ Everything is code-rendered (PIL → ffmpeg), voices are free Edge neural TTS, m
 - App assets: `/Users/Zhuanz/中文学习 app/产品介绍素材/` — **re-read this folder every time** (icon/logo/name files get replaced). Product copy rules: `产品介绍-可直接复制.md` section "不要写的".
 - Style reference video: `~/Downloads/soutuya-1a24a86fe26-1cb859538.MP4` (N1 考前突击). Music: `~/Downloads/soutuya-1a24a87caf7-14feb49ad.MP4`.
 - Decisions: `/Users/Zhuanz/中文学习 app/decisions.md` (append chairman decisions the same turn).
-- GitHub (private): https://github.com/bobhere/zhongwen-lesson-video-skill — layout `skill/SKILL.md`, `kit/`, `episodes/`. After changing the skill/kit or adding an episode: `gh repo clone bobhere/zhongwen-lesson-video-skill "$TMPDIR/zlv"`, copy the changed files in, commit (no `.venv`, `work/`, music, screenshots), push.
+- GitHub (public): https://github.com/bobhere/zhongwen-lesson-video-skill — never commit keys, emails, music, screenshots — layout `skill/SKILL.md`, `kit/`, `episodes/`. After changing the skill/kit or adding an episode: `gh repo clone bobhere/zhongwen-lesson-video-skill "$TMPDIR/zlv"`, copy the changed files in, commit (no `.venv`, `work/`, music, screenshots), push.
 
 ## Workflow (≈ 40–60 min of work, render ≈ 6 min)
 1. **Plan the lesson** (write it before coding; show the user the outline + time estimate):
