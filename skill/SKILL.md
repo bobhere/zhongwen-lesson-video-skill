@@ -59,3 +59,17 @@ Everything is code-rendered (PIL → ffmpeg), voices are free Edge neural TTS, m
 - Long renders: run in background (`run_in_background`), never sleep-poll.
 - `rm -rf` on dirs is blocked by a safety check → write to new folder names instead of deleting.
 - Emoji: `ImageFont.truetype("/System/Library/Fonts/Apple Color Emoji.ttc", 160)` + `embedded_color=True`, then scale.
+
+## Covers / thumbnails (chairman-approved 2026-12-06 — do this for every episode, after the video is final)
+Script: `kit/covers/make_thumbs.py <outdir>` (+ `thumb_base.py` for the shocked cat). Add the new episode to its `EPS` dict (tag, l1, l2, bar, hz, py, mean, cat, food) → it writes `epNN_youtube_1280x720.png`, `epNN_tiktok_reels_1080x1920.png`, `epNN_instagram_grid_1080x1440.png`, `epNN_preview_360.png`. Output goes to `.../tiktok-lessons/covers/`.
+
+**Process: write the title FIRST, then draw (the chairman was angry when I skipped this).**
+1. Read `~/.claude/skills/dbs-xhs-title/SKILL.md` (75 formulas; use #1 反常识, #7/#8 专家不告诉你, #11 太晚知道, #22/#24 圈人群, #35 X 时间内结果, #46 我差一点…, #54 停止 X) and `dbs-hook`. Write 4–5 candidate titles for THIS episode's own pain/emotion, each tagged with its formula number, run the 张力检查 (≥2 of: contrast, number, suspense, conflict, result promise), pick one and show the table to the chairman. Each episode needs its own emotion: EP01 = "不服" (Chinese isn't hard → shocked cat), EP02 = restaurant panic (stop pointing at the menu → hungry drooling cat).
+2. The cover must say three things at a glance: **it is Chinese**, **who it's for** (FOR BEGINNERS / TRAVELING TO CHINA?), **why click** (conflict/curiosity). A lone hanzi is not enough.
+
+**Template = MrBeast-style, simple (the chairman rejected every "busy" version):** background = one red→orange gradient. Left: ONE huge emotional cat face (shocked / hungry), glow behind it. Right: ONE left-aligned column, top→bottom: yellow tag → 2-line Impact headline fitted to the same width (line 1 yellow, line 2 white, thick black stroke) → black hook bar (yellow + white text) → white proof card (hanzi + pinyin + `= MEANING`). No arrows, ✓/✗, scattered words, stars or small print. Vertical: tag, headline, then cat (left) + proof card (right), hook bar last, all inside y 240–1680 so the 1080×1440 grid crop and TikTok's bottom UI never cut anything.
+- Sizes: YouTube 1280×720 (<2 MB, bottom-right ~220×80 is covered by the duration badge). TikTok & IG Reels 1080×1920 (same file; TikTok has no separate cover upload in most sources → if upload isn't possible, put the cover as the video's first frame). IG grid = center 3:4 crop of the vertical.
+- All text is rendered with real fonts (Impact, Hiragino Sans GB, Arial Unicode) — never AI-generated text (hanzi/pinyin get drawn wrong). Emoji via Apple Color Emoji 160 → resize.
+- Always eyeball the 360×202 preview. No FREE, no gift wording, no old brand name.
+
+**Using Codex for covers (lesson):** the first Codex run at max reasoning produced nothing for ~10 min and was stopped; with `-c model_reasoning_effort="medium"` and shortcuts written into the prompt it delivered in ~4 min. But Codex's layouts came out busy and patching on top made it worse. Best: write the title + exact layout coordinates myself (the template above), or have Codex only render a fully specified layout; check every image myself.
