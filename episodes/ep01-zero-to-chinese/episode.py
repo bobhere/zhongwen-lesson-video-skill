@@ -52,7 +52,7 @@ def s2d(c, lt, B):
     c.add(lt, 0, lambda d: mt(d, CW // 2, 125, "Characters snap together like Lego", 54, INK))
     rows = [("日", "月", "明", "míng", "bright", BLUE), ("女", "子", "好", "hǎo", "good", RED), ("木", "木", "林", "lín", "woods", GREEN)]
     for k, (a, b, r, p, m, col) in enumerate(rows):
-        y = 290 + k * 215; s = 1 + 3 * k
+        y = 255 + k * 192; s = 1 + 3 * k
         def parts(d, a=a, b=b, y=y):
             for x, ch in ((240, a), (470, b)):
                 rr(d, [x - 80, y - 80, x + 80, y + 80], 22, fill=(255, 255, 255), outline=(220, 205, 170), width=4); hz(d, x, y, ch, 120, INK)
@@ -109,7 +109,7 @@ def o1(c, lt, B):
             rr(d, [50, y - 42, 760, y + 42], 22, fill=(255, 255, 255), outline=(228, 216, 186), width=3)
             hz(d, 80, y, h, 56, INK, "lm"); py(d, 330, y, p, 38, BLUE, "lm"); mt(d, 560, y, m, 38, RED, "l")
         c.add(lt, 0.5 + k * 0.4, f, 0.3, 14)
-    sec = ["1   Verbs never change", "2   Characters are pictures", "3   Four tones: mā má mǎ mà"]
+    sec = ["1   Verbs never change", "2   Characters are pictures", "3   Four tones change meaning"]
     for k, s in enumerate(sec):
         y = 290 + k * 130
         c.add(lt, 2.8 + k * 0.5, lambda d, s=s, y=y: (rr(d, [800, y - 50, CW - 40, y + 50], 26, fill=(255, 238, 215), outline=ORANGE, width=3), mt(d, 830, y, s, 40, INK, "l")), 0.3, 14)

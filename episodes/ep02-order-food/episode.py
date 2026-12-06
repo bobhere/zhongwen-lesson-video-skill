@@ -51,7 +51,7 @@ def e2d(c, lt, B):
             py(d, x0 + w / 2, 520, p, 46, BLUE); mt(d, x0 + w / 2, 580, m, 44, INK)
             if k == 3: emo(d, x0 + w / 2, 190, "🥟", 90)
         rise(c, lt, B.st[1 + k], f, 0.45)
-    if whole: c.add(lt, B.st[6], lambda d: (rr(d, [250, 640, CW - 250, 740], 50, fill=GREEN), mt(d, CW // 2, 692, "我要两个饺子  =  I want two dumplings!", 52, "white")), 0.4)
+    if whole: c.add(lt, B.st[6], lambda d: (rr(d, [130, 640, CW - 130, 740], 50, fill=GREEN), mt(d, CW // 2, 692, "我要两个饺子  =  I want two dumplings!", 46, "white")), 0.4)
 def e3b(c, lt, B):
     c.add(lt, 0, lambda d: mt(d, CW // 2, 150, "Many Chinese dishes are hot...", 56, INK))
     c.add(lt, B.st[0] + 0.3, lambda d: emo(d, 1040, 400, "🌶️", 230), 0.5, 20)

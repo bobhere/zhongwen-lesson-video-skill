@@ -414,7 +414,7 @@ def wrap(d, text, font, maxw):
 def caption(img, B, lt):
     txt = None
     for k, c in enumerate(B.clips):
-        if lt >= B.st[k] and c not in ZHIDS: txt = TXT[c].replace("H S K", "HSK")
+        if lt >= B.st[k] and c not in ZHIDS: txt = TXT[c].replace("H S K", "HSK").replace("Learn Chinese and Mandarin", "Learn Chinese & Mandarin")
     if not txt: return
     d = ImageDraw.Draw(img); f = F(RB, 46); lines = wrap(d, txt, f, 1500)
     y = 1010 - (len(lines) - 1) * 32
